@@ -5,7 +5,7 @@ BLM101 Dönem Projesi  / 4-Bit Full Adder Simülatörü
 ## Öğrenci Bilgileri
 * **Ad Soyad:** Ömer Konaçoğlu
 * **Öğrenci Numarası:** 25360859050
-* **Bölüm:** Bilgisayar Mühendisliği
+* **Bölüm:** Bilgisayar Mühendisliği 1.Sınıf
 
 ## Proje Konusu
 **1. Grup:** Sayısal Mantık ve Aritmetik Devreler — Sanal Kapılar ile 4-Bit Tam Toplayıcı (Full Adder) Simülatörü
